@@ -1,4 +1,4 @@
 Final architecture design
 
 
-![](https://lucid.app/publicSegments/view/2802428a-63d6-45e0-85aa-209eb68c5727/image.png)
+![Leeg diagram](https://user-images.githubusercontent.com/23150561/233716990-e62f6e0e-d2d8-4f62-9d3a-bc7a819c65e1.png)
